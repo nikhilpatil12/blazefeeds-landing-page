@@ -9,7 +9,7 @@ import { getPlatformIconByName } from '@/utils';
 const Footer: React.FC = () => {
     return (
         <footer className="bg-hero-background text-foreground py-10">
-            <div className="max-w-7xl w-full mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div className="max-w-7xl w-full mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
                 <div>
                     <Link href="/" className="flex items-center gap-2">
                          <Image src={siteDetails.siteLogo} width={40} height={40} alt="logo" />
@@ -25,6 +25,16 @@ const Footer: React.FC = () => {
                     <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
                     <ul className="text-foreground-accent">
                         {footerDetails.quickLinks.map(link => (
+                            <li key={link.text} className="mb-2">
+                                <Link href={link.url} className="hover:text-foreground">{link.text}</Link>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+                <div>
+                    <h4 className="text-lg font-semibold mb-4">Legal</h4>
+                    <ul className="text-foreground-accent">
+                        {footerDetails.legalLinks.map(link => (
                             <li key={link.text} className="mb-2">
                                 <Link href={link.url} className="hover:text-foreground">{link.text}</Link>
                             </li>

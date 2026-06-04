@@ -3,6 +3,7 @@ import { IMenuItem, ISocials } from "@/types";
 export const footerDetails: {
     subheading: string;
     quickLinks: IMenuItem[];
+    legalLinks: IMenuItem[];
     email: string;
     telephone: string;
     socials: ISocials;
@@ -20,6 +21,20 @@ export const footerDetails: {
         {
             text: "FAQ",
             url: "#faq"
+        }
+    ],
+    legalLinks: [
+        {
+            text: "Privacy Policy",
+            url: "/privacy-policy"
+        },
+        {
+            text: "End User Agreement",
+            url: "/eua"
+        },
+        {
+            text: "Refund Policy",
+            url: "/refund-policy"
         }
     ],
     email: 'info@nikpatil.com',

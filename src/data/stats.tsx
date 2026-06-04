@@ -1,22 +1,22 @@
-import { BsBarChartFill, BsFillStarFill } from "react-icons/bs";
-import { PiGlobeFill } from "react-icons/pi";
+import { PiGlobeFill, PiPaintBrushBroadFill } from "react-icons/pi";
+import { HiSparkles } from "react-icons/hi2";
 
 import { IStats } from "@/types";
 
 export const stats: IStats[] = [
     {
-        title: "20M+",
-        icon: <BsBarChartFill size={34} className="text-blue-500" />,
-        description: "Transactions processed securely every day, providing real-time insights."
+        title: "3 Platforms",
+        icon: <PiGlobeFill size={34} className="text-blue-500" />,
+        description: "Available on Android, iOS, and macOS — your feeds go where you go."
     },
     {
-        title: "5.0",
-        icon: <BsFillStarFill size={34} className="text-yellow-500" />,
-        description: "Star rating, consistently maintained across app stores."
+        title: "12+ Themes",
+        icon: <PiPaintBrushBroadFill size={34} className="text-purple-500" />,
+        description: "Catppuccin, Dracula, Nord, Tokyo Night, Gruvbox, and more — or create your own."
     },
     {
-        title: "200+ ",
-        icon: <PiGlobeFill size={34} className="text-green-600" />,
-        description: "Financial Institutions, seamlessly integrated, so you can manage all accounts."
+        title: "3+ AI Providers",
+        icon: <HiSparkles size={34} className="text-yellow-500" />,
+        description: "Cloud AI powered by Gemini, DeepSeek, and OpenAI — plus local Ollama support."
     }
 ];

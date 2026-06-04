@@ -8,10 +8,6 @@ export default function PrivacyPolicy() {
       <Head>
         <title>Privacy Policy | Blaze Feeds</title>
         <meta name="description" content="Privacy Policy of Blaze Feeds" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-        />
       </Head>
       <main className="max-w-3xl mx-auto px-6 py-12 text-white-500 font-inter">
         <h1 className="text-4xl font-bold mb-6 text-white-600 leading-tight">Privacy Policy</h1>

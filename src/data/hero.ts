@@ -1,6 +1,6 @@
 export const heroDetails = {
     heading: 'A Smarter Way to Stay Updated',
     subheading: 'Your News, Your Way. Anywhere. Anytime.',
-    paragraph: 'Blaze Feeds is a modern and sleek RSS reader designed for those who want a fast, distraction-free way to stay updated across their favorite sources. Whether you\'re on macOS, iOS, iPadOS, or Android, your news syncs seamlessly, keeping you informed wherever you go.',
+    paragraph: 'Blaze Feeds is a modern, AI-powered RSS reader built for speed and clarity. Sync with FreshRSS, Miniflux, or Nextcloud News across macOS, iOS, and Android. Summarize articles instantly with cloud AI or your own models — no clutter, no tracking, just content.',
     centerImageSrc: '/images/hero-mockup.png',
 }

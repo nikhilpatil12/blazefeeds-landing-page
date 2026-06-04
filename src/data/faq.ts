@@ -4,40 +4,35 @@ import { siteDetails } from "./siteDetails";
 export const faqs: IFAQ[] = [
     {
         question: `Is ${siteDetails.siteName} secure?`,
-        answer: 'Yes! We encrypt all your backups to ensure your data remains private and protected. Your feeds and preferences stay secure with us.',
+        answer: 'Absolutely. Your backups are encrypted with AES-256-CBC and PBKDF2 key derivation. Your API keys are stored in secure device storage and never leave your device. We don\'t collect, sell, or share any of your data.',
     },
     {
         question: `Can I use ${siteDetails.siteName} on multiple devices?`,
-        answer: 'Yes! Blaze Feeds syncs seamlessly across macOS, iOS, iPadOS, and Android, so you can read your news anywhere.',
+        answer: 'Yes! Blaze Feeds syncs seamlessly across macOS, iOS, iPadOS, and Android. Your feeds, read status, and starred articles stay in sync wherever you go.',
     },
     {
-        question: 'Does Blaze Feeds support third-party RSS services?',
-        answer: `Currently, ${siteDetails.siteName} supports FreshRSS, with more integrations coming soon.`,
+        question: 'Which RSS services does Blaze Feeds support?',
+        answer: `${siteDetails.siteName} connects via the Google Reader API and supports FreshRSS, Miniflux, Nextcloud News, and other compatible services. You can also use fully local feeds with no server required.`,
     },
     {
-        question: 'Can I customize my reading experience?',
-        answer: 'Absolutely! Blaze Feeds offers light & dark mode, customizable fonts, and layout adjustments to match your preferences.',
+        question: 'What is BlazeFeeds Cloud AI?',
+        answer: 'BlazeFeeds Cloud AI is our built-in summarization service. It requires zero setup — no API keys, no configuration. Just tap summarize and get an instant, well-formatted summary powered by Gemini, DeepSeek, and OpenAI with automatic fallback.',
     },
     {
-        question: 'What if I need help using the app?',
-        answer: 'Our support team is happy to assist! You can reach us via email, and we also provide in-app guides and a knowledge base to help you get started.',
-    },
-    {
-        question: 'Is Blaze Feeds free to use?',
-        answer: 'Yes! Blaze Feeds offers a free tier with essential features. For advanced options like unlimited feeds, custom themes, and AI-powered summaries, we offer a Pro plan.',
-    },
-    {
-        question: 'Does Blaze Feeds support AI-powered article summarization?',
-        answer: 'Yes! Blaze Feeds provides AI-generated summaries for articles, making it easier to skim through news and updates quickly.',
-    },
-    {
-        question: 'Which AI services does Blaze Feeds support for summarization?',
-        answer: 'Currently, Blaze Feeds supports AI summarization using Ollama, Google and OpenAI. We may add support for more services in the future.',
+        question: 'What\'s the difference between AI Pro and AI Max?',
+        answer: 'Both plans include BlazeFeeds Cloud AI with zero-config article summarization. AI Pro gives you 150 summaries per month, while AI Max gives you 1,000 summaries per month plus priority support. Both include all Pro features.',
     },
     {
         question: 'Do I need an API key for AI summarization?',
-        answer: 'Yes, to use AI summarization, you need to either use self hosted Ollama or provide your API key for the service you want to use. Blaze Feeds does not store your API key, and it is only used to fetch summaries for your articles.',
-    }
-    
-    
+        answer: 'Not for BlazeFeeds Cloud AI — it works instantly with no setup. If you prefer to use your own models, Pro users can bring their own API keys for OpenAI, Google Gemini, or run completely private summarization via self-hosted Ollama.',
+    },
+    {
+        question: 'Can I customize my reading experience?',
+        answer: 'Absolutely! Blaze Feeds offers 12+ premium themes including Catppuccin, Dracula, Nord, Tokyo Night, and more. You can also create your own custom themes, adjust fonts, text scaling, line heights, and switch between light and dark mode.',
+    },
+    {
+        question: 'Is Blaze Feeds free to use?',
+        answer: 'Yes! The free tier includes 1 server account, up to 5 feeds, and backup & restore. Upgrade to Pro for unlimited feeds, custom themes, BYOK AI summarization, and more — or add Cloud AI with the AI Pro or AI Max plans.',
+    },
+
 ];

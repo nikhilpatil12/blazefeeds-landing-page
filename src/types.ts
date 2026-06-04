@@ -21,6 +21,11 @@ export interface IPricing {
     type: string;
     price: number | string | string[];
     features: string[];
+    description?: string;
+    highlighted?: boolean;
+    period?: string;
+    yearlyPrice?: string;
+    lifetimePrice?: string;
 }
 
 export interface IFAQ {

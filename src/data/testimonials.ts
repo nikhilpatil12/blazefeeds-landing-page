@@ -3,21 +3,21 @@ import { siteDetails } from "./siteDetails";
 
 export const testimonials: ITestimonial[] = [
     {
-        name: 'John Smith',
-        role: 'CEO at Company',
-        message: `${siteDetails.siteName}'s AI-driven insights have transformed how we approach financial planning for our clients. It's an invaluable resource in the modern financial landscape.`,
+        name: 'Alex Rivera',
+        role: 'Tech Blogger',
+        message: `${siteDetails.siteName}'s cloud AI summarizer is a game changer. I can skim through hundreds of articles in minutes without missing the important details.`,
         avatar: '/images/testimonial-1.webp',
     },
     {
-        name: 'Jane Doe',
-        role: 'CTO at Startup',
-        message: `As a CTO, I'm impressed by ${siteDetails.siteName}'s robust security measures and seamless integrations. It's rare to find an app that balances user-friendliness with such advanced technology.`,
+        name: 'Priya Sharma',
+        role: 'Software Engineer',
+        message: `I love that ${siteDetails.siteName} syncs with my self-hosted FreshRSS and works beautifully across my Mac and iPhone. The themes are gorgeous too.`,
         avatar: '/images/testimonial-2.webp',
     },
     {
-        name: 'Emily Johnson',
-        role: 'Product Manager',
-        message: `${siteDetails.siteName} is revolutionizing personal finance management. Its intuitive design and powerful features make it an indispensable tool for anyone serious about financial growth.`,
+        name: 'Jordan Chen',
+        role: 'Product Designer',
+        message: `Finally an RSS reader that respects my privacy and looks premium. The encrypted backups and no-tracking policy give me real peace of mind.`,
         avatar: '/images/testimonial-3.webp',
     },
 ];
