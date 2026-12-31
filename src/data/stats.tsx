@@ -2,12 +2,13 @@ import { PiGlobeFill, PiPaintBrushBroadFill } from "react-icons/pi";
 import { HiSparkles } from "react-icons/hi2";
 
 import { IStats } from "@/types";
+import { features } from "./features";
 
 export const stats: IStats[] = [
     {
-        title: "3 Platforms",
+        title: "iOS & Android",
         icon: <PiGlobeFill size={34} className="text-blue-500" />,
-        description: "Available on Android, iOS, and macOS — your feeds go where you go."
+        description: "Available on iPhone, iPad, and Android. The iPad app also runs on Macs with Apple silicon."
     },
     {
         title: "12+ Themes",
@@ -15,8 +16,10 @@ export const stats: IStats[] = [
         description: "Catppuccin, Dracula, Nord, Tokyo Night, Gruvbox, and more — or create your own."
     },
     {
-        title: "3+ AI Providers",
+        title: features.release230 ? "6 AI Options" : "3+ AI Providers",
         icon: <HiSparkles size={34} className="text-yellow-500" />,
-        description: "Cloud AI powered by Gemini, DeepSeek, and OpenAI — plus local Ollama support."
+        description: features.release230
+            ? "Cloud AI, On-Device AI, Apple Intelligence, OpenAI, Gemini, and Ollama."
+            : "Cloud AI powered by Gemini, DeepSeek, and OpenAI — plus local Ollama support."
     }
 ];

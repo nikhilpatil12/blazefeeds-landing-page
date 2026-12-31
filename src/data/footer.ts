@@ -1,4 +1,5 @@
 import { IMenuItem, ISocials } from "@/types";
+import { features } from "./features";
 
 export const footerDetails: {
     subheading: string;
@@ -21,7 +22,8 @@ export const footerDetails: {
         {
             text: "FAQ",
             url: "#faq"
-        }
+        },
+        ...(features.starterPacks ? [{ text: "Settings", url: "/settings" }] : [])
     ],
     legalLinks: [
         {

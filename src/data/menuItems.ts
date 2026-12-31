@@ -1,4 +1,5 @@
 import { IMenuItem } from "@/types";
+import { features } from "./features";
 
 export const menuItems: IMenuItem[] = [
     {
@@ -12,5 +13,6 @@ export const menuItems: IMenuItem[] = [
     {
         text: "FAQ",
         url: "#faq"
-    }
+    },
+    ...(features.starterPacks ? [{ text: "Settings", url: "/settings" }] : [])
 ];

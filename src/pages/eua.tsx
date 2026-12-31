@@ -26,15 +26,24 @@ const EndUserAgreement = () => {
             <p className="mt-2 text-lg">The App offers the following pricing options:</p>
             <ul className="list-disc list-inside mt-2 space-y-3 text-lg text-white-100">
               <li>
-                <strong>Monthly Subscription:</strong> $1.99 per month.
+                <strong>Pro Monthly:</strong> $0.99 per month.
               </li>
               <li>
-                <strong>Annual Subscription:</strong> $19.99 per year.
+                <strong>Pro Annual:</strong> $9.99 per year.
               </li>
               <li>
-                <strong>Lifetime Purchase:</strong> $30 (Introductory Price) for lifetime access.
+                <strong>Pro Lifetime:</strong> $29.99 once for lifetime access.
+              </li>
+              <li>
+                <strong>AI Pro:</strong> $1.99 per month, with 150 Cloud AI summaries per month.
+              </li>
+              <li>
+                <strong>AI Max:</strong> $4.99 per month, with 1,000 Cloud AI summaries per month.
               </li>
             </ul>
+            <p className="mt-2 text-lg">
+              Prices are in US dollars and can vary by country. The price shown in the store before you confirm is the price you pay.
+            </p>
           </div>
           
           <div>

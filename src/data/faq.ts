@@ -1,14 +1,15 @@
 import { IFAQ } from "@/types";
 import { siteDetails } from "./siteDetails";
+import { features } from "./features";
 
 export const faqs: IFAQ[] = [
     {
         question: `Is ${siteDetails.siteName} secure?`,
-        answer: 'Absolutely. Your backups are encrypted with AES-256-CBC and PBKDF2 key derivation. Your API keys are stored in secure device storage and never leave your device. We don\'t collect, sell, or share any of your data.',
+        answer: 'Your backups are encrypted with AES-256-CBC and PBKDF2 key derivation. Your API keys are stored on your device and sent only to the provider they belong to, never to us. We don\'t sell your data. Cloud AI sends the article you summarize to our server and an AI provider, and you can turn off crash reporting in the app. Our Privacy Policy has the details.',
     },
     {
         question: `Can I use ${siteDetails.siteName} on multiple devices?`,
-        answer: 'Yes! Blaze Feeds syncs seamlessly across macOS, iOS, iPadOS, and Android. Your feeds, read status, and starred articles stay in sync wherever you go.',
+        answer: 'Yes! Blaze Feeds syncs seamlessly across iPhone, iPad, and Android. On Macs with Apple silicon, you can use the iPad app. Your feeds, read status, and starred articles stay in sync wherever you go.',
     },
     {
         question: 'Which RSS services does Blaze Feeds support?',
@@ -24,7 +25,9 @@ export const faqs: IFAQ[] = [
     },
     {
         question: 'Do I need an API key for AI summarization?',
-        answer: 'Not for BlazeFeeds Cloud AI — it works instantly with no setup. If you prefer to use your own models, Pro users can bring their own API keys for OpenAI, Google Gemini, or run completely private summarization via self-hosted Ollama.',
+        answer: features.release230
+            ? 'No. BlazeFeeds Cloud AI needs no setup with an AI Pro or AI Max plan. Pro users can also summarize privately with On-Device AI, or Apple Intelligence on supported devices, connect a self-hosted Ollama server, or use their own OpenAI or Google Gemini key.'
+            : 'Not for BlazeFeeds Cloud AI — it works instantly with no setup. If you prefer to use your own models, Pro users can bring their own API keys for OpenAI, Google Gemini, or run completely private summarization via self-hosted Ollama.',
     },
     {
         question: 'Can I customize my reading experience?',
