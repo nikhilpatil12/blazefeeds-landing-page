@@ -4,15 +4,15 @@ import { features } from "./features";
 export const menuItems: IMenuItem[] = [
     {
         text: "Features",
-        url: "#features"
+        url: "/#features"
     },
     {
         text: "Pricing",
-        url: "#pricing"
+        url: "/#pricing"
     },
     {
         text: "FAQ",
-        url: "#faq"
+        url: "/#faq"
     },
     ...(features.starterPacks ? [{ text: "Settings", url: "/settings" }] : [])
 ];

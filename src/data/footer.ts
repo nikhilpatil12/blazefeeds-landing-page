@@ -13,15 +13,23 @@ export const footerDetails: {
     quickLinks: [
         {
             text: "Features",
-            url: "#features"
+            url: "/#features"
         },
         {
             text: "Pricing",
-            url: "#pricing"
+            url: "/#pricing"
         },
         {
             text: "FAQ",
-            url: "#faq"
+            url: "/#faq"
+        },
+        {
+            text: "FreshRSS app",
+            url: "/freshrss-app"
+        },
+        {
+            text: "Miniflux app",
+            url: "/miniflux-app"
         },
         ...(features.starterPacks ? [{ text: "Settings", url: "/settings" }] : [])
     ],
