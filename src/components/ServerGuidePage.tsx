@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 import AppStructuredData from "./AppStructuredData";
 import AppStoreButton from "./AppStoreButton";
@@ -97,6 +98,27 @@ const ServerGuidePage: React.FC<{ guide: ServerGuide }> = ({ guide }) => {
                 <p className="mt-6 text-base text-foreground-accent">
                     Blaze Feeds is an independent app. It’s closed source, and it isn’t made or endorsed by the {server} project.
                 </p>
+            </section>
+
+            <section className="mt-20 max-w-5xl mx-auto">
+                <h2 className="text-xl font-semibold">Further reading</h2>
+                <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-base">
+                    <li>
+                        <Link href="/blog/freshrss-vs-miniflux" className="text-secondary underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary">
+                            FreshRSS vs Miniflux
+                        </Link>
+                    </li>
+                    <li>
+                        <Link href="/blog/best-freshrss-miniflux-apps" className="text-secondary underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary">
+                            Best FreshRSS &amp; Miniflux mobile apps
+                        </Link>
+                    </li>
+                    <li>
+                        <Link href="/blog/summarize-rss-feeds-with-ollama" className="text-secondary underline underline-offset-4 decoration-secondary/40 hover:decoration-secondary">
+                            Summarize RSS feeds locally with Ollama
+                        </Link>
+                    </li>
+                </ul>
             </section>
 
             <CTA />

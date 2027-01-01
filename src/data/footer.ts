@@ -28,6 +28,10 @@ export const footerDetails: {
             url: "/guide"
         },
         {
+            text: "Blog",
+            url: "/blog"
+        },
+        {
             text: "FreshRSS app",
             url: "/freshrss-app"
         },
