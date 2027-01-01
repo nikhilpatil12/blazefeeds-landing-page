@@ -99,12 +99,12 @@ export const guideMetadata = (guide: Pick<ServerGuide, "slug" | "title" | "descr
         description: guide.description,
         url: `/${guide.slug}`,
         type: "website" as const,
-        images: ["/images/og-image.png"],
+        images: ["/images/share.jpg"],
     },
     twitter: {
         card: "summary_large_image" as const,
         title: guide.title,
         description: guide.description,
-        images: ["/images/twitter-image.png"],
+        images: ["/images/share.jpg"],
     },
 });

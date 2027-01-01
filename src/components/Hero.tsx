@@ -21,8 +21,8 @@ const Hero: React.FC = () => {
             </div>
 
             <div className="text-center">
-            <h1 className="text-4xl md:text-6xl md:leading-tight font-bold text-foreground max-w-lg md:max-w-2xl mx-auto">{heroDetails.heading}</h1>
-            <h6 className="text-xl md:text-3xl md:leading-tight font-bold text-foreground max-w-lg md:max-w-2xl mx-auto">{heroDetails.subheading}</h6>
+            <h1 className="text-4xl md:text-6xl md:leading-tight font-bold text-foreground max-w-lg md:max-w-3xl mx-auto text-balance">{heroDetails.heading}</h1>
+            <p className="text-xl md:text-3xl md:leading-tight font-bold text-foreground max-w-lg md:max-w-2xl mx-auto">{heroDetails.subheading}</p>
                 <p className="mt-4 text-foreground max-w-lg mx-auto">{heroDetails.paragraph}</p>
                 <div className="mt-6 flex flex-col sm:flex-row items-center sm:gap-4 w-fit mx-auto">
                     <AppStoreButton />
@@ -37,7 +37,7 @@ const Hero: React.FC = () => {
                     sizes="(max-width: 768px) 100vw, 384px"
                     priority={true}
                     unoptimized={true}
-                    alt="Blaze Feeds - AI RSS Reader with Smart Summaries"
+                    alt="Blaze Feeds home screen on an iPhone, with smart views, folders and unread counts"
                     className='relative mt-12 md:mt-16 mx-auto z-10'
                 />
             </div>

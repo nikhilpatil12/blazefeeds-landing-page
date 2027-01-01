@@ -5,12 +5,12 @@ import { features } from "./features"
 
 export const benefits: IBenefit[] = [
     {
-        title: "Seamless Reading, Anywhere",
-        description: "Stay updated across iPhone, iPad, and Android with real-time feed synchronization.",
+        title: "Sync With FreshRSS and Miniflux",
+        description: "Connect your server and keep your feeds and read articles in sync on iPhone, iPad, and Android. No server? Add feeds right in the app.",
         bullets: [
             {
                 title: "Multi-Server Support",
-                description: "Sync with FreshRSS, Miniflux, Nextcloud News, and other Google Reader API compatible services.",
+                description: "Sync with FreshRSS, Miniflux, and other Google Reader API compatible services.",
                 icon: <FiRss size={26} />
             },
             {
@@ -31,10 +31,11 @@ export const benefits: IBenefit[] = [
                 icon: <FiGrid size={26} />
             }] : []),
         ],
-        imageSrc: "/images/mockup-1.gif"
+        imageSrc: "/images/mockup-1.gif",
+        imageAlt: "Reading an article in Blaze Feeds on an iPhone"
     },
     {
-        title: "AI That Works For You",
+        title: "AI Article Summaries",
         description: "Summarize articles instantly with multiple AI options — from zero-config cloud AI to fully private local models.",
         bullets: [
             {
@@ -54,14 +55,15 @@ export const benefits: IBenefit[] = [
             },
             {
                 title: "Article Text Extraction",
-                description: "Strip away ads, clutter, and paywalls with a one-tap distraction-free article reader.",
+                description: "Read the full text of most articles in one tap, without the clutter around it.",
                 icon: <FiZap size={26} />
             }
         ],
-        imageSrc: "/images/mockup-2.png"
+        imageSrc: "/images/mockup-2.png",
+        imageAlt: "Article list in Blaze Feeds with headlines, previews and pictures"
     },
     {
-        title: "Your Data, Your Privacy",
+        title: "A Private RSS Reader With No Ads",
         description: "No ads, no data selling, and you choose where your articles are summarized.",
         bullets: [
             {
@@ -70,8 +72,8 @@ export const benefits: IBenefit[] = [
                 icon: <FiLock size={26} />
             },
             {
-                title: "Private & Secure Syncing",
-                description: "Your feeds sync securely across devices without exposing your reading history.",
+                title: "Direct Sync With Your Server",
+                description: "The app talks straight to your own server. Feeds you add in the app are fetched by your device.",
                 icon: <FiUser size={26} />
             },
             {
@@ -80,6 +82,7 @@ export const benefits: IBenefit[] = [
                 icon: <FiShield size={26} />
             }
         ],
-        imageSrc: "/images/mockup-3.png"
+        imageSrc: "/images/mockup-3.png",
+        imageAlt: "Choosing an encryption key for a backup in Blaze Feeds"
     },
 ]

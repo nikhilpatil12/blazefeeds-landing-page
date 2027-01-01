@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/og-image.png',
+        url: '/images/share.jpg',
         width: 1200,
-        height: 675,
+        height: 630,
         alt: siteDetails.siteName,
       },
     ],
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: siteDetails.metadata.title,
     description: siteDetails.metadata.description,
-    images: ['/images/twitter-image.png'],
+    images: ['/images/share.jpg'],
   },
 };
 

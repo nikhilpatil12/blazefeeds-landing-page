@@ -35,7 +35,7 @@ const AppStructuredData: React.FC<{ prices?: boolean }> = ({ prices }) => {
         name: siteDetails.siteName,
         description: "An RSS reader for iPhone, iPad and Android that works on its own or with FreshRSS and Miniflux.",
         url: siteDetails.siteUrl,
-        image: `${siteDetails.siteUrl}images/og-image.png`,
+        image: `${siteDetails.siteUrl}images/share.jpg`,
         applicationCategory: "UtilitiesApplication",
         operatingSystem: "iOS, iPadOS, Android",
         sameAs: [ctaDetails.appStoreUrl, ctaDetails.googlePlayUrl],

@@ -9,11 +9,11 @@ export const faqs: IFAQ[] = [
     },
     {
         question: `Can I use ${siteDetails.siteName} on multiple devices?`,
-        answer: 'Yes! Blaze Feeds syncs seamlessly across iPhone, iPad, and Android. On Macs with Apple silicon, you can use the iPad app. Your feeds, read status, and starred articles stay in sync wherever you go.',
+        answer: 'Yes! It runs on iPhone, iPad, and Android, and the iPad app also runs on Macs with Apple silicon. With a FreshRSS or Miniflux account, your feeds, read status, and starred articles sync between devices. Feeds you add in the app stay on that device, and you can move them with a backup or an OPML file.',
     },
     {
         question: 'Which RSS services does Blaze Feeds support?',
-        answer: `${siteDetails.siteName} connects via the Google Reader API and supports FreshRSS, Miniflux, Nextcloud News, and other compatible services. You can also use fully local feeds with no server required.`,
+        answer: `${siteDetails.siteName} connects via the Google Reader API and supports FreshRSS, Miniflux, and other compatible services. You can also use fully local feeds with no server required.`,
     },
     {
         question: 'What is BlazeFeeds Cloud AI?',

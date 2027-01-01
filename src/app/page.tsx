@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+
 import AppStructuredData from "@/components/AppStructuredData";
 import Hero from "@/components/Hero";
 // import Testimonials from "@/components/Testimonials";
@@ -11,6 +13,8 @@ import Stats from "@/components/Stats";
 import CTA from "@/components/CTA";
 // import Stats from "@/components/Stats";
 // import Testimonials from "@/components/Testimonials";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const HomePage: React.FC = () => {
   return (

@@ -2,8 +2,8 @@ export const siteDetails = {
     siteName: 'Blaze Feeds',
     siteUrl: 'https://blazefeeds.nikpatil.com/',
     metadata: {
-        title: "Blaze Feeds – AI Powered RSS Reader | Fast, Customizable & Cross-Platform",
-        description: "Stay updated effortlessly with Blaze Feeds, the AI-powered RSS reader that delivers smart summarization, deep customization, and FreshRSS support. Available for iPhone, iPad, and Android.",
+        title: "Blaze Feeds: AI RSS Reader for iPhone, iPad & Android",
+        description: "Follow your favorite sites in one RSS reader for iPhone, iPad and Android. Sync with FreshRSS or Miniflux and get AI summaries. Free to start, no ads.",
     },
     language: 'en-us',
     locale: 'en-US',
