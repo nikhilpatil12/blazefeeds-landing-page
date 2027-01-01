@@ -17,22 +17,22 @@ const starterFeeds = aiFeedCategories.flatMap((category) =>
 
 const post: BlogPost = {
     slug: "best-ai-ml-rss-feeds",
-    title: `${totalAiFeedCount} best AI & machine learning RSS feeds (with free OPML download)`,
-    seoTitle: `${totalAiFeedCount} Best AI & Machine Learning RSS Feeds + Free OPML`,
+    title: `${totalAiFeedCount} best full-text AI & machine learning RSS feeds (free OPML)`,
+    seoTitle: `${totalAiFeedCount} Best Full-Text AI & ML RSS Feeds + Free OPML`,
     description:
-        "A verified list of 25 active AI and machine learning RSS feeds—labs, engineers, newsletters, news, and arXiv—plus one-click OPML download for Blaze Feeds, FreshRSS, or Miniflux.",
+        "15 well-known AI and machine learning RSS feeds verified to include real full articles (not one-line teasers), plus a free OPML 2.0 download for Blaze Feeds, FreshRSS, or Miniflux.",
     excerpt:
-        "Follow AI research labs, practitioners, newsletters, and papers without an algorithm deciding what you see. Every feed below was verified live on January 1, 2027—import all 25 at once with the free OPML file.",
+        "Tired of RSS feeds that only send a headline and a one-line blurb? Every feed below is well known and verified to include real article content (~800 to 6,400 words median)—import all 15 with the free OPML file.",
     category: "Feed Lists",
     publishedAt: "2027-01-01",
     updatedAt: "2027-01-01",
-    readingTime: "5 min read",
+    readingTime: "4 min read",
     featured: true,
     keywords: [
         "best ai rss feeds",
+        "full text ai rss feeds",
         "machine learning rss feeds opml",
         "ai newsletters rss",
-        "arxiv rss feed",
         "opml file ai blogs",
     ],
     topics: [
@@ -43,7 +43,7 @@ const post: BlogPost = {
             title: category.title,
         })),
         { id: "how-to-import", title: "How to import OPML" },
-        { id: "verification", title: "How we verified these feeds" },
+        { id: "verification", title: "What we checked (and left out)" },
     ],
     relatedSlugs: [
         "summarize-rss-feeds-with-ollama",
@@ -54,10 +54,11 @@ const post: BlogPost = {
         <>
             <ArticleSection id="download" title="Download the complete OPML file">
                 <p>
-                    Skip copying URLs one by one. This OPML 2.0 file imports all{" "}
-                    {totalAiFeedCount} feeds grouped into 5 folders straight into Blaze Feeds,
-                    FreshRSS, Miniflux, NetNewsWire, FeedMe, Read You, or any other standard
-                    RSS reader.
+                    Too many “best AI RSS feed” lists include feeds that send only a headline
+                    or 20-word teaser. This OPML 2.0 file includes {totalAiFeedCount}{" "}
+                    well-known sources grouped into 4 folders, and every single one sends
+                    substantial article content straight into your reader—so offline reading
+                    and AI summaries work without fetching the web page.
                 </p>
                 <div className="rounded-2xl bg-white/[0.04] ring-1 ring-white/15 p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
                     <div>
@@ -65,8 +66,8 @@ const post: BlogPost = {
                             ai-ml-rss-feeds.opml
                         </p>
                         <p className="text-sm text-foreground-accent mt-1">
-                            {totalAiFeedCount} verified feeds · 5 categories · OPML 2.0 · Updated
-                            January 1, 2027
+                            {totalAiFeedCount} full-text feeds · 4 categories · OPML 2.0 ·
+                            Verified January 1, 2027
                         </p>
                     </div>
                     <a
@@ -79,9 +80,9 @@ const post: BlogPost = {
                     </a>
                 </div>
                 <p className="text-base">
-                    Heads-up for noisy days: the three arXiv feeds and NVIDIA/AWS blogs publish
-                    frequently. Putting them in a separate folder keeps your main reading list
-                    calm—and makes them easy to skim with{" "}
+                    Note: AWS Machine Learning Blog and MarkTechPost publish daily, so put
+                    them in their own folder if you want a quieter main inbox—or skim them
+                    with{" "}
                     <InlineLink href="/blog/private-ai-rss-summaries-compared">
                         AI summaries
                     </InlineLink>
@@ -92,9 +93,8 @@ const post: BlogPost = {
             <ArticleSection id="starter-five" title="Just want 5 feeds to start?">
                 <p>
                     If you’re starting out—or using Blaze Feeds’ free tier without a sync
-                    server (which includes up to 5 local feeds)—this compact mix covers labs,
-                    open-source releases, practical LLM notes, and reporting without flooding
-                    your inbox:
+                    server (which includes up to 5 local feeds)—this set pairs five
+                    well-known voices that all deliver complete articles:
                 </p>
                 <BulletList
                     items={starterFeeds.map((feed) => (
@@ -102,7 +102,8 @@ const post: BlogPost = {
                             <InlineLink href={feed.htmlUrl} external>
                                 <strong>{feed.name}</strong>
                             </InlineLink>{" "}
-                            — {feed.description} (<InlineCode>{feed.xmlUrl}</InlineCode>)
+                            ({feed.typicalLength}) — {feed.description} (
+                            <InlineCode>{feed.xmlUrl}</InlineCode>)
                         </span>
                     ))}
                 />
@@ -131,7 +132,7 @@ const post: BlogPost = {
                                         </InlineLink>
                                     </h3>
                                     <span className="text-sm text-foreground-accent">
-                                        {feed.cadence}
+                                        {feed.cadence} · {feed.typicalLength}
                                     </span>
                                 </div>
                                 <p className="mt-2 text-base text-foreground-accent">
@@ -176,20 +177,47 @@ const post: BlogPost = {
                 />
             </ArticleSection>
 
-            <ArticleSection id="verification" title="How we verified these feeds">
-                <Callout title="Checked live on January 1, 2027">
+            <ArticleSection id="verification" title="What we checked (and what we left out)">
+                <Callout title="Audited for real article content on January 1, 2027">
                     <p>
-                        Every feed URL in this list and inside the OPML file returned HTTP 200
-                        with valid RSS or Atom XML and had published entries in 2026 or January
-                        2027.
-                    </p>
-                    <p>
-                        We deliberately left out sites that don’t expose an official working
-                        feed—for example, Anthropic doesn’t publish a direct official RSS
-                        endpoint, and Meta AI’s legacy feed URL returned HTML rather than XML
-                        when checked—so your reader won’t immediately throw sync errors.
+                        We measured plain-text word counts across the 10 most recent entries of
+                        every feed. Every feed above returned HTTP 200 valid XML, published
+                        active posts in late 2026 or January 2027, and had a median article
+                        length between ~800 and ~6,400 words.
                     </p>
                 </Callout>
+                <p>
+                    Several famous sites were left out specifically because their official RSS
+                    feeds only send short blurbs or empty descriptions—you’ll still want Web
+                    view or Reader view (Pro) if you add them separately:
+                </p>
+                <BulletList
+                    items={[
+                        <>
+                            <strong>Blurb-only official feeds:</strong> Hugging Face Blog (0
+                            words), Google DeepMind (0–15 words), Google Research (~2 words),
+                            OpenAI News (~23 words), Wired AI (~22 words), TechCrunch AI (~24
+                            words), and Machine Learning Mastery (~25 words).
+                        </>,
+                        <>
+                            <strong>Short truncated excerpts:</strong> NVIDIA Developer Blog
+                            (~84 words — swapped for the main NVIDIA Blog above), The Verge AI
+                            (~117 words), Ars Technica AI (~141 words), and Lilian Weng (~126
+                            words).
+                        </>,
+                        <>
+                            <strong>No full articles or no official feed:</strong> arXiv feeds
+                            only carry ~200-word paper abstracts at high volume, and Anthropic
+                            doesn’t publish a direct official RSS feed.
+                        </>,
+                        <>
+                            <strong>Switched feed variant:</strong> Simon Willison’s{" "}
+                            <InlineCode>atom/everything/</InlineCode> mixes in brief link
+                            notes, so we switched to <InlineCode>atom/entries/</InlineCode>{" "}
+                            (median ~900 words, minimum 334 words).
+                        </>,
+                    ]}
+                />
             </ArticleSection>
         </>
     ),
