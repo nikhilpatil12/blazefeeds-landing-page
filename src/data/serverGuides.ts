@@ -90,7 +90,7 @@ export const miniflux: ServerGuide = {
     ],
 };
 
-export const guideMetadata = (guide: ServerGuide) => ({
+export const guideMetadata = (guide: Pick<ServerGuide, "slug" | "title" | "description">) => ({
     title: `${guide.title} | ${siteDetails.siteName}`,
     description: guide.description,
     alternates: { canonical: `/${guide.slug}` },

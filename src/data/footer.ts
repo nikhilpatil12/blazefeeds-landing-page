@@ -24,6 +24,10 @@ export const footerDetails: {
             url: "/#faq"
         },
         {
+            text: "Guide",
+            url: "/guide"
+        },
+        {
             text: "FreshRSS app",
             url: "/freshrss-app"
         },

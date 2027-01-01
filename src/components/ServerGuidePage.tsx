@@ -1,5 +1,6 @@
 import Image from "next/image";
 
+import AppStructuredData from "./AppStructuredData";
 import AppStoreButton from "./AppStoreButton";
 import Container from "./Container";
 import CTA from "./CTA";
@@ -33,6 +34,7 @@ const ServerGuidePage: React.FC<{ guide: ServerGuide }> = ({ guide }) => {
 
     return (
         <Container>
+            <AppStructuredData />
             <section className="pt-32 md:pt-40 grid md:grid-cols-[1fr_auto] gap-12 md:gap-16 items-center max-w-5xl mx-auto">
                 <div>
                     <h1 className="text-4xl md:text-6xl md:leading-tight font-bold text-balance">{guide.title}</h1>

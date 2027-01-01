@@ -14,5 +14,9 @@ export const menuItems: IMenuItem[] = [
         text: "FAQ",
         url: "/#faq"
     },
+    {
+        text: "Guide",
+        url: "/guide"
+    },
     ...(features.starterPacks ? [{ text: "Settings", url: "/settings" }] : [])
 ];

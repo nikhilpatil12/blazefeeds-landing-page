@@ -1,3 +1,4 @@
+import AppStructuredData from "@/components/AppStructuredData";
 import Hero from "@/components/Hero";
 // import Testimonials from "@/components/Testimonials";
 import Pricing from "@/components/Pricing/Pricing";
@@ -14,6 +15,7 @@ import CTA from "@/components/CTA";
 const HomePage: React.FC = () => {
   return (
     <>
+      <AppStructuredData prices />
       <Hero />
       {/* <Logos /> */}
       <Container>
