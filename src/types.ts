@@ -8,6 +8,8 @@ export interface IBenefit {
     description: string;
     imageSrc: string;
     imageAlt: string;
+    /** More pictures to fade through after imageSrc. */
+    fadeImages?: string[];
     bullets: IBenefitBullet[]
 }
 

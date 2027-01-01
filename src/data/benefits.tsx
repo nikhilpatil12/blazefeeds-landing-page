@@ -31,8 +31,9 @@ export const benefits: IBenefit[] = [
                 icon: <FiGrid size={26} />
             }] : []),
         ],
-        imageSrc: "/images/mockup-1.gif",
-        imageAlt: "Reading an article in Blaze Feeds on an iPhone"
+        imageSrc: "/images/theme-1.webp",
+        fadeImages: [2, 3, 4, 5].map((n) => `/images/theme-${n}.webp`),
+        imageAlt: "An article in Blaze Feeds on an iPhone, shown in different color themes"
     },
     {
         title: "AI Article Summaries",
